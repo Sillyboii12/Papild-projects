@@ -12,13 +12,14 @@
             <h1 id="HomeH1">Home</h1>
         </div>
         <div id="nav">
-        <nav>
-            <a href="#">About</a>
-            <a href="#">Post</a>
-            <a href="#">Blogs</a>
-        </nav>
+            <nav>
+                <a href="/about">About</a>
+                <a href="/post">Post</a>
+                <a href="/blogs">Blogs</a>
+                <a href="#">Home</a>
+            </nav>
         </div>
 
-</header>
+    </header>
 </body>
 </html>
